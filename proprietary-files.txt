@@ -990,6 +990,9 @@ vendor/etc/sensors/config/tcs3701.json
 vendor/etc/sensors/hals.conf
 vendor/etc/sensors/sns_reg_config
 
+# Sensors - UDALS model - from marble OS3.0.4.0.VMRMIXM
+vendor/lib64/hw/vendor.xiaomi.sensor.citsensorservice@2.0-impl.so:vendor/etc/sensors/udals-model.json|4c126eaa40967309153822599be8727b516188d9|449d07b1bbae51bd2227495b7daed3fffd202f64
+
 # Sensors - SSC calibration
 vendor/lib64/libssccalapi@2.0.so
 
